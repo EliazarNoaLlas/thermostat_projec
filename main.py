@@ -1,4 +1,11 @@
-from gui.app import start_app
+# main.py
+"""
+🔥 Termostato Inteligente - Simulación Completa
+Punto de entrada del programa con interfaz moderna CustomTkinter
+"""
+
+from gui.app import ThermostatApp
 
 if __name__ == "__main__":
-    start_app()
+    app = ThermostatApp()
+    app.run()

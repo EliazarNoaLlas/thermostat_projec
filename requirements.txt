@@ -1,6 +1,22 @@
-requests
-openmeteo-requests
-pandas
-requests-cache
-retry-requests
-tk
+# requirements.txt
+
+# GUI moderna
+customtkinter>=5.2.0
+pillow>=10.0.0
+
+# APIs de clima
+requests>=2.31.0
+openmeteo-requests>=1.1.0
+pandas>=2.0.0
+requests-cache>=1.1.0
+retry-requests>=2.0.0
+
+# Sonidos y efectos
+pygame>=2.5.0
+
+# Datos y matemáticas
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Logs
+loguru>=0.7.0
