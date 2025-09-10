@@ -1,0 +1,6 @@
+requests
+openmeteo-requests
+pandas
+requests-cache
+retry-requests
+tk
